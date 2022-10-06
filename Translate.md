@@ -10,7 +10,7 @@
 6. ``python3 manage.py compilemessages``
 7. ``python3 manage.py runserver``
 
-## Debugging:
+## Debugging
 Insert in a ``views.py``:
 ``
 from django.utils.translation import gettext as _
