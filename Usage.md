@@ -1,4 +1,4 @@
-# How to add a 'Current running' iframe to your website
+# How to add a 'Current running' iframe to your website (EMS Live Board)
 ![2022-11-10_21-06](https://user-images.githubusercontent.com/39700889/201195382-18ace3f3-8fc1-4131-8ab9-bd0a5c94146a.png)
 
 Make sure in your .env file your timezone is correctly defined. (Rebuild the docker image after changing.)
